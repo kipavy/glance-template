@@ -34,10 +34,10 @@
   cache: 1m
   title: NAS · Services
   sites:
-    - title: Dockhand
-      url: http://docker.lan:3001/
-      check-url: http://docker.lan:3001/
-      icon: sh:dockhand.png
+    - title: Arcane
+      url: http://docker.lan:3552/
+      check-url: http://docker.lan:3552/
+      icon: sh:arcane
     - title: Glance
       url: https://kipavy.fr/
       check-url: http://docker.lan:9998/
@@ -64,10 +64,6 @@
   title: Oracle · Accès
   groups:
     - links:
-        - title: Dockhand
-          url: http://100.106.7.73:3000/
-          description: Tailscale uniquement
-          icon: sh:dockhand.png
         - title: qBittorrent-nox
           url: http://100.106.7.73:8091/
           description: arrêté volontairement
