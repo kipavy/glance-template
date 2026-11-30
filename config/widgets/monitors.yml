@@ -53,6 +53,17 @@
 
 - type: monitor
   cache: 1m
+  title: NAS · Jeux
+  sites:
+    - title: MiniTroopers
+      url: https://minitroopers.kipavy.fr/
+      icon: https://minitroopers.kipavy.fr/favicon.ico
+    - title: 650km
+      url: https://650km.kipavy.fr/
+      icon: https://650km.kipavy.fr/favicon.ico
+
+- type: monitor
+  cache: 1m
   title: Oracle · Cloud
   sites:
     - title: Vaultwarden
