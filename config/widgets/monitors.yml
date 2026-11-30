@@ -51,16 +51,24 @@
       check-url: http://docker.lan:2283/
       icon: di:immich
 
-- type: monitor
-  cache: 1m
+- type: docker-containers
   title: NAS · Jeux
-  sites:
-    - title: MiniTroopers
+  hide-by-default: true
+  containers:
+    minitroopers:
+      name: MiniTroopers
       url: https://minitroopers.kipavy.fr/
       icon: /assets/minitroopers.png
-    - title: 650km
+      hide: false
+    650km:
+      name: 650km
       url: https://650km.kipavy.fr/
       icon: /assets/650km.png
+      hide: false
+    enshrouded:
+      name: Enshrouded Dedicated Server
+      icon: https://enshrouded.wiki.gg/images/Site-logo.png
+      hide: false
 
 - type: monitor
   cache: 1m
@@ -82,10 +90,6 @@
 - type: docker-containers
   hide-by-default: true
   containers:
-    enshrouded:
-      name: Enshrouded Dedicated Server
-      icon: https://enshrouded.wiki.gg/images/Site-logo.png
-      hide: false
     any-sync-bundle:
       name: Anytype
       icon: https://ecosystem.ipfs.tech/images/projects/icon-anytype.png
