@@ -1,3 +1,6 @@
+server:
+  assets-path: /app/config/assets
+
 theme:
   background-color: 240 21 15
   contrast-multiplier: 1.2

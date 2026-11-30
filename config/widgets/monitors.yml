@@ -57,10 +57,10 @@
   sites:
     - title: MiniTroopers
       url: https://minitroopers.kipavy.fr/
-      icon: https://minitroopers.kipavy.fr/favicon.ico
+      icon: /assets/minitroopers.png
     - title: 650km
       url: https://650km.kipavy.fr/
-      icon: https://650km.kipavy.fr/favicon.ico
+      icon: /assets/650km.png
 
 - type: monitor
   cache: 1m
